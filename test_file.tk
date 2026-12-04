@@ -1,0 +1,8 @@
+ပြပါ(file.write("lm_file_test.txt", "Hello LAY MYO"))
+ပြပါ(file.exists("lm_file_test.txt"))
+ပြပါ(file.read("lm_file_test.txt"))
+ပြပါ(file.append("lm_file_test.txt", " LM LANGUAGE"))
+ပြပါ(file.read("lm_file_test.txt"))
+ပြပါ(file.size("lm_file_test.txt"))
+ပြပါ(file.delete("lm_file_test.txt"))
+ပြပါ(file.exists("lm_file_test.txt"))

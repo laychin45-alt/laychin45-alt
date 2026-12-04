@@ -1,0 +1,6 @@
+try
+let result = 10 / 0
+catch error
+print("ERROR CAUGHT")
+end
+print("TK CONTINUES")

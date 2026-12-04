@@ -1,0 +1,39 @@
+{
+  "registry": "LAY MYO TECHNOLOGY",
+  "registry_version": "1.0",
+  "packages": {
+    "hello-world": {
+      "description": "First LM test package",
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "path": "packages/hello-world/1.0.0",
+          "files": {
+            "hello.tk": "e6d658a2bb9a582d67a5847cdd0cf98dba4ef9245a3730d5ac28d0414c87a66d",
+            "lm-package.json": "a1de645bcf8eb5af0235975b03901bb4dfbd3903faa87262cfd7e3f5430b95ff"
+          }
+        }
+      }
+    },
+    "publisher-test": {
+      "description": "Publisher test package",
+      "latest": "1.0.1",
+      "versions": {
+        "1.0.0": {
+          "path": "packages/publisher-test/1.0.0",
+          "files": {
+            "lm-package.json": "8becabfc9e70e3a4e61b749d569b71d331b93fe2db0b5275ef325a4b4af34a96",
+            "hello.tk": "340be79ea9100f3c07751ccbf2a76c8d8cf5632972798bc491d3acb199ef4fd2"
+          }
+        },
+        "1.0.1": {
+          "path": "packages/publisher-test/1.0.1",
+          "files": {
+            "lm-package.json": "f5e6e3a8e45af7985a94d5b63ca5c87152e1a35102d2d787adc93efdc53fd823",
+            "hello.tk": "340be79ea9100f3c07751ccbf2a76c8d8cf5632972798bc491d3acb199ef4fd2"
+          }
+        }
+      }
+    }
+  }
+}

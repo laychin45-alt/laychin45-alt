@@ -1,0 +1,8 @@
+{
+  "name": "hello-world",
+  "version": "1.0.0",
+  "description": "First LM test package",
+  "files": [
+    "hello.tk"
+  ]
+}

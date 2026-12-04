@@ -1,0 +1,7 @@
+ပြပါ(math.sqrt(25))
+ပြပါ(math.pow(2, 3))
+ပြပါ(math.abs(-15))
+ပြပါ(math.floor(4.8))
+ပြပါ(math.ceil(4.2))
+ပြပါ(math.factorial(5))
+ပြပါ(math.round(3.14159, 2))

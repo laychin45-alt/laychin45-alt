@@ -1,0 +1,6 @@
+ပြပါ(system.platform())
+ပြပါ(system.python_version())
+ပြပါ(system.cwd())
+ပြပါ(system.make_dir("lm_system_test_dir"))
+ပြပါ(system.list_dir("lm_system_test_dir"))
+ပြပါ(system.time())

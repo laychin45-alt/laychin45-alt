@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "commands": {
+    "variable": {
+      "en": "let",
+      "my": "သတ်မှတ်"
+    },
+    "output": {
+      "en": "print",
+      "my": "ပြပါ"
+    },
+    "condition": {
+      "en": "if",
+      "my": "အကယ်၍"
+    },
+    "alternative": {
+      "en": "else",
+      "my": "မဟုတ်လျှင်"
+    },
+    "loop": {
+      "en": "repeat",
+      "my": "ထပ်လုပ်"
+    },
+    "function": {
+      "en": "function",
+      "my": "လုပ်ဆောင်ချက်"
+    },
+    "return": {
+      "en": "return",
+      "my": "ပြန်ပေး"
+    },
+    "end": {
+      "en": "end",
+      "my": "ပြီးဆုံး"
+    },
+    "try": {
+      "en": "try",
+      "my": "ကြိုးစားပါ"
+    },
+    "catch": {
+      "en": "catch",
+      "my": "အမှားဖြစ်လျှင်"
+    },
+    "true": {
+      "en": "true",
+      "my": "မှန်"
+    },
+    "false": {
+      "en": "false",
+      "my": "မှား"
+    },
+    "not": {
+      "en": "not",
+      "my": "မဟုတ်"
+    },
+    "and": {
+      "en": "and",
+      "my": "နှင့်"
+    },
+    "or": {
+      "en": "or",
+      "my": "သို့မဟုတ်"
+    },
+    "file_write": {
+      "en": "write_file",
+      "my": "ဖိုင်ရေး"
+    },
+    "file_read": {
+      "en": "read_file",
+      "my": "ဖိုင်ဖတ်"
+    }
+  }
+}

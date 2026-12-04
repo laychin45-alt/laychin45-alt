@@ -1,0 +1,7 @@
+let number = 5
+if number > 3
+print("IF WORKS")
+else
+print("ELSE WORKS")
+repeat 3
+print("LOOP WORKS")

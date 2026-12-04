@@ -1,0 +1,3 @@
+write_file("tk_note.txt", "Hello from TK LANGUAGE")
+let message = read_file("tk_note.txt")
+print(message)

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.tar.gz
+
+# Local repository clone
+/LAY-MYO/
+
+# Local backup files
+*.before_*
+/README_MY_BACKUP.md
